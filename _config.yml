@@ -25,7 +25,7 @@ author:
   avatar           : "profile.jpg"
   name             : "Alejandro Morales Hernández"
   pronouns         : "He/Him"
-  bio              : "Postdoctoral researcher"
+  bio              : "ML & Optimization researcher"
   location         : "Aalst, Belgium"
   employer         : "Université Libre de Bruxelles (ULB)"
   uri              : # URL
@@ -86,6 +86,8 @@ publication_category:
     title: 'Journal Articles'
   conferences:
     title: 'Conference Papers'
+  white-paper:
+    title: 'White papers, news articles and other publications'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
