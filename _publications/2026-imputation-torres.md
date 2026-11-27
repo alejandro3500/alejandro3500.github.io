@@ -7,7 +7,7 @@ date: 2026-11-18
 excerpt: 'This paper proposes an adaptive ensemble learning framework that combines models trained under different missing-data conditions to improve traffic data imputation accuracy while optimizing model selection and computational efficiency.'
 date: 2025-02-17
 venue: 'IEEE Open Journal of Intelligent Transportation Systems'
-paperurl: ''
+paperurl: 'https://doi.org/10.1109/OJITS.2026.3756202'
 bibtexurl: '../files/imputation_bibtex.bib'
 citation: 'Morales-Hernández, A., Guastella, D.A., Bontempi, G. (2026). &quot;A Data-Driven Ensemble Method for Accurate Traffic Data Imputation.&quot; <i>IEEE Open Journal of Intelligent Transportation Systems</i>.'
 ---
