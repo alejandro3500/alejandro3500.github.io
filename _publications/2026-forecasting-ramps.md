@@ -4,7 +4,7 @@ collection: publications
 category: manuscripts
 permalink: /publication/2026-forecasting-ramps
 excerpt: 'The paper proposes a multivariate time series classification method with imbalance-aware preprocessing and ensemble learning to improve Wind Power Ramp Event forecasting, achieving over 85% accuracy and 88% weighted F1 score on real-world wind power data.'
-date: 2026-03-13
+date: 2026-08-01
 venue: 'Electric Power Systems Research'
 paperurl: 'https://doi.org/10.1016/j.epsr.2026.112951'
 bibtexurl: '../files/forecasting_ramps.bib'

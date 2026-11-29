@@ -5,7 +5,7 @@ category: manuscripts
 permalink: /publication/2026-imputation-torres
 date: 2026-11-18
 excerpt: 'This paper proposes an adaptive ensemble learning framework that combines models trained under different missing-data conditions to improve traffic data imputation accuracy while optimizing model selection and computational efficiency.'
-date: 2025-02-17
+date: 2026-11-23
 venue: 'IEEE Open Journal of Intelligent Transportation Systems'
 paperurl: 'https://doi.org/10.1109/OJITS.2026.3756202'
 bibtexurl: '../files/imputation_bibtex.bib'
