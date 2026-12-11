@@ -9,7 +9,9 @@ redirect_from:
 
 Welcome to my personal page! Here you will find an overview of my main projects and publications. I hold a degree in Computer Science from the Central University of Las Villas, Cuba, and have more than 10 years of research experience in Artificial Intelligence. Both my Bachelor’s and Master’s research were centered on developing and applying diversity measures to design ensembles of classifiers, aiming to improve predictive performance in bioinformatics problems such as protein classification. In 2019, I moved to Belgium to begin my PhD studies at UHasselt, focusing on smart optimization for complex, uncertain, and computationally expensive problems, as well as challenges in time series analysis. Additionally, I have experience in project management and software development, working both with the scientific community and within business environments.  
 
-I am currently a Postdoctoral Researcher in the Machine Learning Group at the Université Libre de Bruxelles (ULB), where I work on projects related to mobility and energy. In parallel, I serve as a Research Collaborator at UHasselt, focusing on the intersection of optimization and Machine Learning algorithms.
+From 2023 to 2026 I was a Postdoctoral Researcher in the Machine Learning Group at the Université Libre de Bruxelles (ULB), where I worked on projects related to mobility and energy. In parallel, I served as a Research Collaborator at UHasselt, focusing on the intersection of optimization and Machine Learning algorithms.
+
+I am currently a Data Scientist in the Data & AI for industry lab at the Sirris, where I work on projects related to predictive model controllers and computer vision.
 
 Research interests
 ======
