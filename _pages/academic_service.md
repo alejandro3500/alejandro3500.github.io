@@ -63,9 +63,6 @@ Completed
     bonding, Time series analysis and forecasting. Role: researcher/contributor. Partners:
     FlandersMake, UHasselt, Ghent University. Funding body: Flanders AI Research Program.
     Amount awarded to the project: Not disclosed
-
-Ongoing:
-
   * Multiroofs project (2026)
     Topics: Digital Twins, rooftop activation, and knowledge representation. Role: WP3 co-leader
     (Joint Training Scheme for 30 public authorities in NWE). Partners: 14 partners from Belgium,
@@ -85,7 +82,7 @@ In preparation / requested:
     submission. Funding body: MSCA. Amount awarded to the project: To be confirmed
   * R&D project (2026)
     Topics: Explainable Energy Optimization and Forecasting under Uncertainty. Role: main AI
-    expert for preparation. Partners: Jetpack SR, ULB. Status: in preparation for submission.
+    expert for Test your Idea draft. Partners: Jetpack SR, ULB. Status: in preparation for submission.
     Funding body: Innoviris. Amount awarded to the project: To be confirmed
   * Applied PhD proposal (2025)
     Topics: Digital twins, optimization, forecasting, multi-agent and federated learning. Role: AI
